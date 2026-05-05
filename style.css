@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    background-color: #0f172a; /* Azul muy oscuro, casi negro */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Press Start 2P', cursive;
+}
+
+.monitor {
+    background-color: #94a3b8; /* Gris más apagado */
+    padding: 30px;
+    border-radius: 25px;
+    border: 6px solid #64748b;
+    box-shadow: 15px 15px 0px #020617;
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+}
+
+.pantalla {
+    background-color: #000;
+    /* Un GIF temporal de lluvia/noche */
+    background-image: url('https://64.media.tumblr.com/4b874c60fc53346bc555de6b52ca68f7/tumblr_nhh3bhHD0Q1s6p26ko1_250.gif'); 
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    border: 4px solid #1e293b;
+    position: relative; 
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.cuadro-dialogo {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    background-color: #1e1b4b; /* Azul/morado muy oscuro y serio */
+    border: 4px solid #fff;
+    padding: 15px;
+    min-height: 50px;
+    box-sizing: border-box;
+}
+
+#texto-mensaje {
+    color: #e2e8f0;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.flecha {
+    color: #fff;
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    font-size: 12px;
+    animation: parpadeo 1s infinite;
+}
+
+.oculto { display: none; }
+
+@keyframes parpadeo {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+.marca {
+    text-align: right;
+    color: #475569;
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+.instruccion {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
